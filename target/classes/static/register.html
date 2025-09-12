@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Register User - SMS App</title>
+    <link rel="stylesheet" href="assets/styles.css"/>
+    <script defer src="assets/app.js"></script>
+</head>
+<body>
+<header>
+    <div class="title"><span class="dot"></span><strong>SMS App</strong></div>
+    <nav>
+        <a href="index.html">Dashboard</a>
+        <a href="register.html">Register</a>
+        <a href="groups.html">Groups</a>
+        <a href="assign.html">Assign</a>
+        <a href="message-single.html">Single</a>
+        <a href="message-group.html">Group</a>
+        <a href="deliveries.html">Deliveries</a>
+    </nav>
+</header>
+<div class="toast"></div>
+<main>
+    <h1>Register User</h1>
+    <p class="muted">Add a new user with name, phone number (E.164), and email address.</p>
+    <div class="form-container">
+        <form id="registerForm">
+            <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" name="name" required placeholder="Enter full name">
+            </div>
+            <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" name="phone" required placeholder="+1234567890" pattern="^\+[1-9]\d{1,14}$" title="Enter phone in E.164 format (e.g., +1234567890)">
+                <small>Use E.164 format (e.g., +1234567890)</small>
+            </div>
+            <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" required placeholder="user@example.com">
+            </div>
+            <button type="submit">Register User</button>
+        </form>
+    </div>
+</main>
+</body>
+</html>
+

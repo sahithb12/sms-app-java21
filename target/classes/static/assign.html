@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Assign User to Group - SMS App</title>
+    <link rel="stylesheet" href="assets/styles.css"/>
+    <script defer src="assets/app.js"></script>
+</head>
+<body>
+<header>
+    <div class="title"><span class="dot"></span><strong>SMS App</strong></div>
+    <nav>
+        <a href="index.html">Dashboard</a>
+        <a href="register.html">Register</a>
+        <a href="groups.html">Groups</a>
+        <a href="assign.html">Assign</a>
+        <a href="message-single.html">Single</a>
+        <a href="message-group.html">Group</a>
+        <a href="deliveries.html">Deliveries</a>
+    </nav>
+</header>
+<div class="toast"></div>
+<main>
+    <h1>Assign User to Group</h1>
+    <p class="muted">Assign users to groups. Each user can only be in one group.</p>
+    <div class="form-container">
+        <form id="assignForm">
+            <div class="form-group">
+                <label for="userId">Select User *</label>
+                <select id="userId" name="userId" required><option value="">Loading users...</option></select>
+            </div>
+            <div class="form-group">
+                <label for="groupId">Select Group *</label>
+                <select id="groupId" name="groupId" required><option value="">Loading groups...</option></select>
+            </div>
+            <button type="submit">Assign User to Group</button>
+        </form>
+    </div>
+</main>
+</body>
+</html>
+

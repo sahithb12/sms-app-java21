@@ -1,0 +1,1 @@
+package com.example.smsapp.enums; public enum Scope { SINGLE, GROUP }

@@ -1,0 +1,121 @@
+{
+  "info": {
+    "name": "SMS App",
+    "_postman_id": "java21-resend",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Create User",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/users",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\":\"Alice\",\"phoneE164\":\"+15555550101\",\"email\":\"alice@example.com\"}"
+        }
+      }
+    },
+    {
+      "name": "List Users",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/users"
+      }
+    },
+    {
+      "name": "Create Group",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/groups",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\":\"Customers\",\"type\":\"CUSTOMERS\"}"
+        }
+      }
+    },
+    {
+      "name": "List Groups",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/groups"
+      }
+    },
+    {
+      "name": "Assign User to Group",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/groups/1/assign",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"userId\":1}"
+        }
+      }
+    },
+    {
+      "name": "Send Single Message",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/messages/single",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"userId\":1,\"channel\":\"SMS\",\"content\":\"Hello from SMS App\"}"
+        }
+      }
+    },
+    {
+      "name": "Send Group Message",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/messages/group",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"groupId\":1,\"channel\":\"SMS\",\"content\":\"Group hello!\"}"
+        }
+      }
+    },
+    {
+      "name": "Message Deliveries",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/messages/1/deliveries"
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080"
+    }
+  ]
+}

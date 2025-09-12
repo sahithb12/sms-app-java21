@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Message Deliveries - SMS App</title>
+    <link rel="stylesheet" href="assets/styles.css"/>
+    <script defer src="assets/app.js"></script>
+</head>
+<body>
+<header>
+    <div class="title"><span class="dot"></span><strong>SMS App</strong></div>
+    <nav>
+        <a href="index.html">Dashboard</a>
+        <a href="register.html">Register</a>
+        <a href="groups.html">Groups</a>
+        <a href="assign.html">Assign</a>
+        <a href="message-single.html">Single</a>
+        <a href="message-group.html">Group</a>
+        <a href="deliveries.html">Deliveries</a>
+    </nav>
+</header>
+<div class="toast"></div>
+<main>
+    <h1>Message Deliveries</h1>
+    <p class="muted">Track the delivery status of all sent messages. Enter a message ID to view deliveries.</p>
+    <div class="form-container">
+        <form id="deliveriesForm">
+            <div class="form-group">
+                <label for="messageId">Message ID *</label>
+                <input type="text" id="messageId" name="messageId" required placeholder="Enter message ID">
+            </div>
+            <button type="submit">View Deliveries</button>
+        </form>
+    </div>
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>User</th>
+                    <th>Provider</th>
+                    <th>Status</th>
+                    <th>Error</th>
+                    <th>Sent At</th>
+                </tr>
+            </thead>
+            <tbody id="deliveriesList">
+                <tr><td colspan="6">No deliveries</td></tr>
+            </tbody>
+        </table>
+    </div>
+</main>
+</body>
+</html>
+

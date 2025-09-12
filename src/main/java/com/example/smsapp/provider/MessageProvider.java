@@ -1,0 +1,1 @@
+package com.example.smsapp.provider; public interface MessageProvider { String send(String target, String content) throws Exception; }

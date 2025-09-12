@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Send Group Message - SMS App</title>
+    <link rel="stylesheet" href="assets/styles.css"/>
+    <script defer src="assets/app.js"></script>
+</head>
+<body>
+<header>
+    <div class="title"><span class="dot"></span><strong>SMS App</strong></div>
+    <nav>
+        <a href="index.html">Dashboard</a>
+        <a href="register.html">Register</a>
+        <a href="groups.html">Groups</a>
+        <a href="assign.html">Assign</a>
+        <a href="message-single.html">Single</a>
+        <a href="message-group.html">Group</a>
+        <a href="deliveries.html">Deliveries</a>
+    </nav>
+</header>
+<div class="toast"></div>
+<main>
+    <h1>Send Group Message</h1>
+    <p class="muted">Broadcast a message to all users in a group via SMS, WhatsApp, or Email.</p>
+    <div class="form-container">
+        <form id="messageGroupForm">
+            <div class="form-group">
+                <label for="groupId">Select Group *</label>
+                <select id="groupId" name="groupId" required><option value="">Loading groups...</option></select>
+            </div>
+            <div class="form-group">
+                <label for="channel">Channel *</label>
+                <select id="channel" name="channel" required>
+                    <option value="">Select delivery channel</option>
+                    <option value="SMS">SMS</option>
+                    <option value="WHATSAPP">WhatsApp</option>
+                    <option value="EMAIL">Email</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="content">Message Content *</label>
+                <textarea id="content" name="content" required placeholder="Enter your message here..." rows="5"></textarea>
+            </div>
+            <button type="submit">Send Group Message</button>
+        </form>
+    </div>
+</main>
+</body>
+</html>
+

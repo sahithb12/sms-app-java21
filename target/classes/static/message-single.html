@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Send Single Message - SMS App</title>
+    <link rel="stylesheet" href="assets/styles.css"/>
+    <script defer src="assets/app.js"></script>
+</head>
+<body>
+<header>
+    <div class="title"><span class="dot"></span><strong>SMS App</strong></div>
+    <nav>
+        <a href="index.html">Dashboard</a>
+        <a href="register.html">Register</a>
+        <a href="groups.html">Groups</a>
+        <a href="assign.html">Assign</a>
+        <a href="message-single.html">Single</a>
+        <a href="message-group.html">Group</a>
+        <a href="deliveries.html">Deliveries</a>
+    </nav>
+</header>
+
+<div class="toast"></div>
+
+<main>
+    <h1>Send Single Message</h1>
+    <p class="muted">Send a message to an individual user via SMS, WhatsApp, or Email.</p>
+
+    <div class="form-container">
+        <form id="messageSingleForm">
+            <div class="form-group">
+                <label for="userId">Select User *</label>
+                <select id="userId" name="userId" required>
+                    <option value="">Loading users...</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="channel">Channel *</label>
+                <select id="channel" name="channel" required>
+                    <option value="">Select delivery channel</option>
+                    <option value="SMS">SMS</option>
+                    <option value="WHATSAPP">WhatsApp</option>
+                    <option value="EMAIL">Email</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="content">Message Content *</label>
+                <textarea id="content" name="content" required placeholder="Enter your message here..." rows="5"></textarea>
+            </div>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+</main>
+</body>
+</html>
